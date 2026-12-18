@@ -1,0 +1,12 @@
+{
+  "name": "cypher-30-sharpen",
+  "description": "The sharpen plugin by cypher-30",
+  "owner": { "name": "cypher-30", "url": "https://github.com/cypher-30" },
+  "plugins": [
+    {
+      "name": "sharpen",
+      "source": "./",
+      "description": "Turns a rough, rambling request into a clear one, and gives Claude ground rules for checking its own work."
+    }
+  ]
+}

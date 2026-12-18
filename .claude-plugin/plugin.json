@@ -1,0 +1,8 @@
+{
+  "name": "sharpen",
+  "version": "0.1.0",
+  "description": "Turns a rough, rambling request into a clear one, and gives Claude ground rules for checking its own work.",
+  "author": { "name": "cypher-30", "url": "https://github.com/cypher-30" },
+  "license": "MIT",
+  "keywords": ["prompting", "workflow", "planning", "handoff"]
+}
